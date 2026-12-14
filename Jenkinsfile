@@ -9,7 +9,7 @@ pipeline {
 
     environment {
         IMAGE_NAME = 'pruthvirajg17/dockerhub-java-app'
-        IMAGE_TAG = 'latest'
+        IMAGE_TAG = "${BUILD_NUMBER}"
     }
 
     stages {
